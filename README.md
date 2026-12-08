@@ -1,6 +1,6 @@
 # Halamoğlu Kombi Servisi – Web Sitesi (Demo)
 
-Eskişehir / Polatlı kombi servisi için Google Ads uyumlu tek sayfa site.
+Eskişehir / Polatlı kombi servisi için Google Ads uyumlu, mobil öncelikli tek sayfa site (arıza bulucu + manometre paneli dahil).
 Statik HTML/CSS/JS — derleme yok, herhangi bir hostinge olduğu gibi yüklenebilir.
 
 ## Dosyalar
